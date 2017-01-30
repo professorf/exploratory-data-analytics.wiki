@@ -26,4 +26,29 @@ Or generally:
 
 ## Means & Mean Notation
 
-The mean, or average, of a vector of numbers is just their sum divided by the size of the vector, which is how many numbers are in the vector.
+The mean, or average, of a vector of numbers is just their sum divided by the size of the vector, which is how many numbers are in the vector. This is written as follows:
+
+![](https://github.com/professorf/exploratory-data-analytics/blob/master/EDAw2-3.PNG)
+
+## Variance
+(to be continued)
+
+## Standard Deviation
+(to be continued)
+
+## Correlation
+(to be continued)
+
+## Matrices
+(to be continued)
+
+## Matrix Operations
+(to be continued)
+
+## Correlation Matrices
+(to be continued)
+
+## Eigenvalues & Eigenvectors
+(to be continued)
+
+
