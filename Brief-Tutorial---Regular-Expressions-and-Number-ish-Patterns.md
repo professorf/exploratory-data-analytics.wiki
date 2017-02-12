@@ -66,6 +66,7 @@ How do you limit the range of repeated characters between a lower bound and a hi
 In our example of no more than three spaces after the area code, this becomes → `\(\d\d\d\)( ){0,3}\d\d\d(-)?\d\d\d\d`. As another example if we want between 1 and 3 spaces after the area code, the regular expression is → `\(\d\d\d\)( ){1,3}\d\d\d(-)?\d\d\d\d`
 
 Note: 
+* `{#}` is shorthand for _exactly_ # repeats. For example : `{3}` would match exactly 3 characters
 * `{#,}` means from lower bound to infinity. For example: `{3,}` would match 3 or more characters.
 * `?` is shorthand for `{0,1}`
 * `*` is shorthand for `{0,}`
