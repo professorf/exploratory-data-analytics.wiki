@@ -43,11 +43,15 @@ Given this background, let's try to recognize a domain name, starting with a val
 
 * _Putting it All Together_. Combining both parts 1 and 2, yields: 
 
- `[A-Za-z][A-Za-z0-9\-]*(.com|.edu|.net|.org)`
+ ```
+ [A-Za-z][A-Za-z0-9\-]*(.com|.edu|.net|.org)
+ ```
+
+ And THAT is a regular expression that recognizes basic domain names.
 
 ## Example: Recognizing Complex Domain Names
 
-The above pattern finds one name and an ending, like `unm.edu`.  But we know domain names can be complex and include subdomains. For example, the Anderson School of Management at the University of New Mexico is `www.mgt.unm.edu`. How do we do this? Here's one way
+_Wait a minute_, you're probably thinking. The above pattern finds one name and an ending, like `unm.edu`.  But we know domain names can be complex and include subdomains. For example, the Anderson School of Management at the University of New Mexico is `www.mgt.unm.edu`. How do we do this? Here's one way
 
 * Take the valid name recognizer part from the previous example…
 
@@ -63,3 +67,8 @@ The above pattern finds one name and an ending, like `unm.edu`.  But we know dom
 
  `([A-Za-z][A-Za-z0-9\-]*\.)*`
 
+* Put that in front of the regular expression for a domain name, and you have a complex domain name recognizer:
+
+ ```
+ ([A-Za-z][A-Za-z0-9\-]*\.)*[A-Za-z][A-Za-z0-9\-]*(.com|.edu|.net|.org)
+ ```
