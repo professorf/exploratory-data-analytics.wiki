@@ -22,5 +22,5 @@ Welcome to the exploratory-data-analytics wiki!
 
 # Week 5 Readings
 * [Programming a Regular Expression Counter in Excel VBA] (https://github.com/professorf/exploratory-data-analytics/wiki/Programming-a-Regular-Expression-Counter-in-VBA)
-* [Programming a Regular Expression Replacer in Excel VBA] ()
+* [Programming a Regular Expression Replacer in Excel VBA] (https://github.com/professorf/exploratory-data-analytics/wiki/Progamming-a-Regular-Expression-Replacer-in-Excel-VBA)
 
