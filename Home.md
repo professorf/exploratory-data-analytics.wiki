@@ -20,3 +20,7 @@ Welcome to the exploratory-data-analytics wiki!
 * [Microsoft Regular Expression Reference](https://msdn.microsoft.com/en-us/library/az24scfc(v=vs.110).aspx)
 * [Microsoft VBScript Regular Expression Object](https://msdn.microsoft.com/en-us/library/ms974570.aspx#scripting05_topic2)
 
+# Week 5 Readings
+* [Programming a Regular Expression Counter in Excel VBA] ()
+* [Programming a Regular Expression Replacer in Excel VBA] ()
+
