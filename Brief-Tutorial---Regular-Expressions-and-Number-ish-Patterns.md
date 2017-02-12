@@ -72,6 +72,23 @@ Note:
 * `*` is shorthand for `{0,}`
 * `+` is shorthand for `{1,}`
 
+## Limiting Repeated Characters: A Specific Number of Repeats
+
+Heretofore, our regular expression for recognizing phone numbers looks as follows: `\(\d\d\d\)( )*\d\d\d(-)?\d\d\d\d`
+
+To clean it up, we can use the `{#}` to recognize a specific number of characters:
+
+```
+\(\d{3}\)( )*\d{3}(-)?\d{4}
+```
+
+And that is our final phone number recognizer.
+
+# Test Your Knowledge
+
+* Modify the regular expression for phone numbers to recognize a 2-digit country code before the area code.
+
+
 
 
 
