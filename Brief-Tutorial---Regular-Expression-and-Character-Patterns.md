@@ -16,7 +16,9 @@ Let's create a regular expression to recognize domain names as a way of learning
 
 You can limit the range of characters you're looking for by putting those characters or ranges in between brackets, `[]`.
 
-For example if you're only interested in the characters `A` through `F`, you can write this as: `[ABCDEF]` or `[A-F]`. In the latter, the dash means "through", so if you are actually looking for a dash, you need to escape the dash with a backslash, `\-`.
+For example if you're only interested in the characters `A` through `F`, you can write this as: `[ABCDEF]` or `[A-F]`. 
+
+(Note: In the latter, the dash means "through", so if you are actually looking for a dash, you need to escape the dash with a backslash, `\-`)
 
 ## Background: Multiple Valid Choices
 
