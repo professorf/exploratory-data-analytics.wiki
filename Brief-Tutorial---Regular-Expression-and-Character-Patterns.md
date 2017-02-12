@@ -72,3 +72,8 @@ _Wait a minute_, you're probably thinking. The above pattern finds one name and 
  ```
  ([A-Za-z][A-Za-z0-9\-]*\.)*[A-Za-z][A-Za-z0-9\-]*(.com|.edu|.net|.org)
  ```
+
+# Test your knowledge
+
+* Write a regular expression to recognize e-mails
+* Write a regular expression to recognize URLs
