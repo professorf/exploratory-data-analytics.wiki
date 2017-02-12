@@ -15,6 +15,7 @@ Welcome to the exploratory-data-analytics wiki!
 
 # Week 4 Readings
 
-* [Regular Expressions: Number Patterns](https://github.com/professorf/exploratory-data-analytics/wiki/Brief-Tutorial---Regular-Expressions-and-Number-ish-Patterns)
-* [Regular Expressions: Character Patterns](https://github.com/professorf/exploratory-data-analytics/wiki/Brief-Tutorial---Regular-Expression-and-Character-Patterns)
+* [Tutorial Regular Expressions: Number Patterns](https://github.com/professorf/exploratory-data-analytics/wiki/Brief-Tutorial---Regular-Expressions-and-Number-ish-Patterns)
+* [Tutorial Regular Expressions: Character Patterns](https://github.com/professorf/exploratory-data-analytics/wiki/Brief-Tutorial---Regular-Expression-and-Character-Patterns)
+* [Microsoft Regular Expression Reference](https://msdn.microsoft.com/en-us/library/az24scfc(v=vs.110).aspx)
 
