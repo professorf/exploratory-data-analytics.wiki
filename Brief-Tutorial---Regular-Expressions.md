@@ -27,3 +27,18 @@ Suppose you want to find all the phone numbers in a file.  You have to specify t
 
  Note: parentheses have a special meaning in regular expressions—they're used to group patterns. So if you want to actually find a parentheses, you have to do what's known as "escaping the character". This means, put a backslash in front of the special character. In our case, the left parentheses `(` and right parentheses `)` are escaped as `\(` and `\)`.
 
+## Handling Optional Characters
+
+Sometimes your pattern is mainly fixed except for a couple of optional characters. For example, phone numbers could be written without the space after the area code: `(505)555-1234`. Or a phone number could be written with out the dash: `(505) 5551234'. Finally a phone number could be written without both the space and dash: `(505)5551234`. 
+
+The question is: how do you handle optional characters? And the answer is: 
+
+1. Put the optional character inside of parentheses `()` 
+2. Followed the parentheses with a question mark `?`. 
+
+**Example**. In our original regular expression, `\(\d\d\d\) \d\d\d-\d\d\d\d`, spaces and dashes were not optional. Following our two-step procedure:
+
+1. `\(\d\d\d\)( )\d\d\d(-)\d\d\d\d`
+2. `\(\d\d\d\)( )?\d\d\d(-)?\d\d\d\d`
+
+In our new regular expression, `\(\d\d\d\)( )?\d\d\d(-)?\d\d\d\d`, spaces and dashes are optional. I should point out that this works not just for individual characters but for strings as well.
