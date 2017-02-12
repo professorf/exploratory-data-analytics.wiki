@@ -25,7 +25,7 @@ For example if you're only interested in the characters `A` through `F`, you can
 Whenever you have multiple valid choices you put them in between `()` and separate them with a pipe, `|`. So if you're looking for the words: dog, cat, or bird in a file, the regular expression would be: `(dog|cat|bird)`
 
 
-## Example: Combining Limiting Characters and Multiple Valid Choices
+## Example: Recognizing Domain Names — Combining Limiting Characters and Multiple Valid Choices
 
 Given this background, let's try to recognize a domain name, starting with a valid name, and then recognizing the ending — .com, .net, .edu, or .org:
 
@@ -45,4 +45,21 @@ Given this background, let's try to recognize a domain name, starting with a val
 
  `[A-Za-z][A-Za-z0-9\-]*(.com|.edu|.net|.org)`
 
+## Example: Recognizing Complex Domain Names
+
+The above pattern finds one name and an ending, like `unm.edu`.  But we know domain names can be complex and include subdomains. For example, the Anderson School of Management at the University of New Mexico is `www.mgt.unm.edu`. How do we do this? Here's one way
+
+* Take the valid name recognizer part from the previous example…
+
+ `[A-Za-z][A-Za-z0-9\-]*`
+
+* … and modify it to look for a dot at the end:
+
+ `[A-Za-z][A-Za-z0-9\-]*\.`
+
+ Note that I had to escape the dot with a `\` because the dot is a special character.  That regular expression will recognize subdomains like www. and mgt.
+
+* Qualify this so it occurs zero or more times by putting it in `()` and follow the parentheses with `*`. Recall `*` means 0 or infinite times:
+
+ `([A-Za-z][A-Za-z0-9\-]*\.)*`
 
