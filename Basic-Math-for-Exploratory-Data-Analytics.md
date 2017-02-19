@@ -40,6 +40,15 @@ The length or magnitude of the vector is define as:
 
 |X|=√(∑_1^N▒x_i^2 )
 
+# Unit Vector
+
+The unit vector of X or (X normalized) is:
+
+![](https://github.com/professorf/exploratory-data-analytics/blob/master/Normalized.PNG)
+
+
+u_X=X/(|X|)=(x_1/√(∑_1^N▒x_i^2 ),…,x_N/√(∑_1^N▒x_i^2 ))=(x_1/|X| ,…,x_N/|X| )
+
 # Variance
 
 The variance of X is defined as:
