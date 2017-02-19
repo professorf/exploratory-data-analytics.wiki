@@ -28,5 +28,5 @@ Welcome to the exploratory-data-analytics wiki!
 
 [Basic Math for Descriptive EDA] (https://github.com/professorf/exploratory-data-analytics/wiki/Basic-Math-for-Exploratory-Data-Analytics)
 
-[Graphs in Statistical Analysis (Anscombe, 1973)] (https://github.com/professorf/exploratory-data-analytics/wiki/Basic-Math-for-Exploratory-Data-Analytics)
+[Graphs in Statistical Analysis (Anscombe, 1973)] (https://github.com/professorf/exploratory-data-analytics/blob/master/anscombe1973.pdf)
 
