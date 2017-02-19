@@ -24,3 +24,9 @@ Welcome to the exploratory-data-analytics wiki!
 * [Programming a Regular Expression Counter in Excel VBA] (https://github.com/professorf/exploratory-data-analytics/wiki/Programming-a-Regular-Expression-Counter-in-VBA)
 * [Programming a Regular Expression Replacer in Excel VBA] (https://github.com/professorf/exploratory-data-analytics/wiki/Programming-a-Regular-Expression-Replacer-in-Excel-VBA)
 
+# Week 6 Readings
+
+[Basic Math for Descriptive EDA] (https://github.com/professorf/exploratory-data-analytics/wiki/Basic-Math-for-Exploratory-Data-Analytics)
+
+[Graphs in Statistical Analysis (Anscombe, 1973)] (https://github.com/professorf/exploratory-data-analytics/wiki/Basic-Math-for-Exploratory-Data-Analytics)
+
