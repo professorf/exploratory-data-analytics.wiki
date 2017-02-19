@@ -73,6 +73,18 @@ _Wait a minute_, you're probably thinking. The above pattern finds one name and 
  ([A-Za-z][A-Za-z0-9\-]*\.)*[A-Za-z][A-Za-z0-9\-]*(.com|.edu|.net|.org)
  ```
 
+* Bonus (Alternative 1)
+
+ ```
+ ([A-Za-z][A-Za-z0-9\-]*\.)+(com|edu|net|org)
+ ```
+
+* Bonus (Alternative 2: Only at boundaries)
+
+ ```
+ \b([A-Za-z][A-Za-z0-9\-]*\.)+(com|edu|net|org)\b
+ ```
+
 # Test your knowledge
 
 * Write a regular expression to recognize e-mails
