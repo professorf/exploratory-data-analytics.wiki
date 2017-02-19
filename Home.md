@@ -30,3 +30,4 @@ Welcome to the exploratory-data-analytics wiki!
 
 [Graphs in Statistical Analysis (Anscombe, 1973)] (https://github.com/professorf/exploratory-data-analytics/blob/master/anscombe1973.pdf)
 
+[Excel Data for Anscombe, 1973] (https://github.com/professorf/exploratory-data-analytics/blob/master/Anscombe1973Data.xlsx)
