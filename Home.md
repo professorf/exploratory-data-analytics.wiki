@@ -26,8 +26,8 @@ Welcome to the exploratory-data-analytics wiki!
 
 # Week 6 Readings
 
-[Basic Math for Descriptive EDA] (https://github.com/professorf/exploratory-data-analytics/wiki/Basic-Math-for-Exploratory-Data-Analytics)
+* [Basic Math for Descriptive EDA] (https://github.com/professorf/exploratory-data-analytics/wiki/Basic-Math-for-Exploratory-Data-Analytics)
 
-[Graphs in Statistical Analysis (Anscombe, 1973)] (https://github.com/professorf/exploratory-data-analytics/blob/master/anscombe1973.pdf)
+* [Graphs in Statistical Analysis (Anscombe, 1973)] (https://github.com/professorf/exploratory-data-analytics/blob/master/anscombe1973.pdf)
 
-[Excel Data for Anscombe, 1973] (https://github.com/professorf/exploratory-data-analytics/blob/master/Anscombe1973Data.xlsx)
+* [Excel Data for Anscombe, 1973] (https://github.com/professorf/exploratory-data-analytics/blob/master/Anscombe1973Data.xlsx)
