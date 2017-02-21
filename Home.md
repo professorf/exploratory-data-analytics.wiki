@@ -34,6 +34,8 @@ Welcome to the exploratory-data-analytics wiki!
 
 * [Reading: Differences in Rhetorical Styles of Candidates] (https://scienmag.com/differences-in-the-rhetorical-styles-of-candidates-in-the-2016-us-presidential-election/)
 
+* [Reading: Kincaid Readability Formulas] (https://github.com/professorf/exploratory-data-analytics/blob/master/Kincaid1975Readability.PNG)
+
 * [Data: Hillary DNC Speech] (http://www.cnn.com/2016/07/28/politics/hillary-clinton-speech-prepared-remarks-transcript/index.html)
 
 * [Data: Trump RNC Speech] (http://abcnews.go.com/Politics/full-text-donald-trumps-2016-republican-national-convention/story?id=40786529)
