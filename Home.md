@@ -39,3 +39,5 @@ Welcome to the exploratory-data-analytics wiki!
 * [Data: Hillary DNC Speech] (http://www.cnn.com/2016/07/28/politics/hillary-clinton-speech-prepared-remarks-transcript/index.html)
 
 * [Data: Trump RNC Speech] (http://abcnews.go.com/Politics/full-text-donald-trumps-2016-republican-national-convention/story?id=40786529)
+
+* [Data: JFK's Space Research Speech] (https://er.jsc.nasa.gov/seh/ricetalk.htm)
