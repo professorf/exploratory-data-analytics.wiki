@@ -31,3 +31,9 @@ Welcome to the exploratory-data-analytics wiki!
 * [Graphs in Statistical Analysis (Anscombe, 1973)] (https://github.com/professorf/exploratory-data-analytics/blob/master/anscombe1973.pdf)
 
 * [Excel Data for Anscombe, 1973] (https://github.com/professorf/exploratory-data-analytics/blob/master/Anscombe1973Data.xlsx)
+
+* [Reading: Differences in Rhetorical Styles of Candidates] (https://scienmag.com/differences-in-the-rhetorical-styles-of-candidates-in-the-2016-us-presidential-election/)
+
+* [Data: Hillary DNC Speech] (http://www.cnn.com/2016/07/28/politics/hillary-clinton-speech-prepared-remarks-transcript/index.html)
+
+* [Data: Trump RNC Speech] (http://abcnews.go.com/Politics/full-text-donald-trumps-2016-republican-national-convention/story?id=40786529)
