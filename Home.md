@@ -48,8 +48,9 @@ No readings
 
 # Week 8 - Social Network Analysis
 
-* [Finding and evaluation community in networks (Newman and Girvan, 2004)] (https://github.com/professorf/exploratory-data-analytics/blob/master/newman-girvan-2004.pdf)
+* [An efficient heuristic procedure for partitioning graphs (Kernighan and Lin, 1970)] (https://github.com/professorf/exploratory-data-analytics/blob/master/Kernighan-Lin-1970.pdf)
 
+* [Finding and evaluation community in networks (Newman and Girvan, 2004)] (https://github.com/professorf/exploratory-data-analytics/blob/master/newman-girvan-2004.pdf)
 
 * [Finding community structure in very large networks (Clauset, Newman, and Moore, 2004)] (https://github.com/professorf/exploratory-data-analytics/blob/master/clauset-newman-moore-2004.pdf)
 
