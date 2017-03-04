@@ -48,7 +48,7 @@ No readings
 
 # Week 8 - Social Network Analysis
 
-* [Finding Community Structure, Clauset et al (2004)] (https://github.com/professorf/exploratory-data-analytics/wiki/Basic-Math-for-Exploratory-Data-Analytics)
+* [Finding Community Structure, Clauset et al (2004)] (https://github.com/professorf/exploratory-data-analytics/blob/master/community-clauset-newman-moore.pdf)
 
 
 
