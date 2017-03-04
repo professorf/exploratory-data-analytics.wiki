@@ -48,7 +48,10 @@ No readings
 
 # Week 8 - Social Network Analysis
 
-* [Finding Community Structure, Clauset et al (2004)] (https://github.com/professorf/exploratory-data-analytics/blob/master/community-clauset-newman-moore.pdf)
+[Finding and evaluation community in networks (Newman and Girvan, 2004)] (https://github.com/professorf/exploratory-data-analytics/blob/master/newman-girvan-2004.pdf)
+
+
+* [Finding Community Structure (Clauset, Newman, and Moore, 2004)] (https://github.com/professorf/exploratory-data-analytics/blob/master/clauset-newman-moore-2004.pdf)
 
 
 
