@@ -41,3 +41,15 @@ Welcome to the exploratory-data-analytics wiki!
 * [Data: Trump RNC Speech] (http://abcnews.go.com/Politics/full-text-donald-trumps-2016-republican-national-convention/story?id=40786529)
 
 * [Data: JFK's Space Research Speech] (https://er.jsc.nasa.gov/seh/ricetalk.htm)
+
+# Week 7 - MIDTERM
+
+No readings
+
+# Week 8 - Social Network Analysis
+
+* [Finding Community Structure, Clauset et al (2004)] (https://github.com/professorf/exploratory-data-analytics/wiki/Basic-Math-for-Exploratory-Data-Analytics)
+
+
+
+
