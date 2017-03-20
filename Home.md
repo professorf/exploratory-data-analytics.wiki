@@ -28,10 +28,6 @@ Welcome to the exploratory-data-analytics wiki!
 
 * [Basic Math for Descriptive EDA] (https://github.com/professorf/exploratory-data-analytics/wiki/Basic-Math-for-Exploratory-Data-Analytics)
 
-* [Graphs in Statistical Analysis (Anscombe, 1973)] (https://github.com/professorf/exploratory-data-analytics/blob/master/anscombe1973.pdf)
-
-* [Excel Data for Anscombe, 1973] (https://github.com/professorf/exploratory-data-analytics/blob/master/Anscombe1973Data.xlsx)
-
 * [Reading: Differences in Rhetorical Styles of Candidates] (https://scienmag.com/differences-in-the-rhetorical-styles-of-candidates-in-the-2016-us-presidential-election/)
 
 * [Reading: Kincaid Readability Formulas] (https://github.com/professorf/exploratory-data-analytics/blob/master/Kincaid1975Readability.PNG)
@@ -53,6 +49,14 @@ No readings
 * [Finding and evaluation community in networks (Newman and Girvan, 2004)] (https://github.com/professorf/exploratory-data-analytics/blob/master/newman-girvan-2004.pdf)
 
 * [Finding community structure in very large networks (Clauset, Newman, and Moore, 2004)] (https://github.com/professorf/exploratory-data-analytics/blob/master/clauset-newman-moore-2004.pdf)
+
+# Week 9-Spring Break
+
+# Week 10 - Linear Regressions
+
+* [Graphs in Statistical Analysis (Anscombe, 1973)] (https://github.com/professorf/exploratory-data-analytics/blob/master/anscombe1973.pdf)
+
+* [Excel Data for Anscombe, 1973] (https://github.com/professorf/exploratory-data-analytics/blob/master/Anscombe1973Data.xlsx)
 
 
 
