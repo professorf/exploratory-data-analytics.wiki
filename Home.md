@@ -58,6 +58,8 @@ No readings
 
 * [Excel Data for Anscombe, 1973] (https://github.com/professorf/exploratory-data-analytics/blob/master/Anscombe1973Data.xlsx)
 
+* [Excel Data for Electoral Votes] (https://github.com/professorf/exploratory-data-analytics/blob/master/ElectoralData.xlsx)
+
 
 
 
