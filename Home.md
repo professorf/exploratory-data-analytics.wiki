@@ -23,6 +23,7 @@ Welcome to the exploratory-data-analytics wiki!
 # Week 5 Readings
 * [Programming a Regular Expression Counter in Excel VBA] (https://github.com/professorf/exploratory-data-analytics/wiki/Programming-a-Regular-Expression-Counter-in-VBA)
 * [Programming a Regular Expression Replacer in Excel VBA] (https://github.com/professorf/exploratory-data-analytics/wiki/Programming-a-Regular-Expression-Replacer-in-Excel-VBA)
+* [Basic Text Mining in R: Word Clouds & Word Frequency] (http://professorf.com/wp-content/uploads/2017/01/WordCloudsFrequency.pdf)
 
 # Week 6 Readings
 
