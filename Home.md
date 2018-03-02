@@ -11,7 +11,7 @@ Welcome to the exploratory-data-analytics wiki!
 * [R Functional Programming Tutorial](http://professorf.com/cognitive-analytics/r-programming-functional-tutorial/)
 
 # Week 2-3 Readings
-(None. In-class activities)
+None. In-class activities
 
 # Week 4 Readings
 
