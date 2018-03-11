@@ -47,6 +47,7 @@ No readings
 * [Finding community structure in very large networks (Clauset, Newman, and Moore, 2004)](https://github.com/professorf/exploratory-data-analytics/blob/master/clauset-newman-moore-2004.pdf)
 
 # Week 9-Spring Break-Sentiment Analysis (optional)
+
 * [Sentiment analysis in Excel (SMEDA)] (http://professorf.com/wp-content/uploads/2016/10/SMEDA_Tutorial_GenerateSentimentAnalysis.pdf)
 * [Sentiment analysis in R] (http://professorf.com/wp-content/uploads/2017/01/Sentiment-Analysis-In-R.pdf)
 
