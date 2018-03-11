@@ -48,8 +48,8 @@ No readings
 
 # Week 9-Spring Break-Sentiment Analysis (optional)
 
-* [Sentiment analysis in Excel (SMEDA)] (http://professorf.com/wp-content/uploads/2016/10/SMEDA_Tutorial_GenerateSentimentAnalysis.pdf)
-* [Sentiment analysis in R] (http://professorf.com/wp-content/uploads/2017/01/Sentiment-Analysis-In-R.pdf)
+* [Sentiment analysis in Excel (SMEDA)](http://professorf.com/wp-content/uploads/2016/10/SMEDA_Tutorial_GenerateSentimentAnalysis.pdf)
+* [Sentiment analysis in R](http://professorf.com/wp-content/uploads/2017/01/Sentiment-Analysis-In-R.pdf)
 
 # Week 10 - Linear Regressions
 
