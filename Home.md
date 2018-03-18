@@ -59,6 +59,7 @@ No readings
 * [R Programming Tutorials: ALL](http://professorf.com/cognitive-analytics/r-programming-functional-tutorial/)
 * [R Programming Tutorial: Indexing Matrices](http://professorf.com/wp-content/uploads/2017/01/RProgramming6.pdf)
 * [R Programming Tutorial: Multiple Regressions](http://professorf.com/wp-content/uploads/2017/01/RProgramming6.pdf)
+* [R Programming Tutorial: Multiple Regressions—Social Media Example](http://professorf.com/wp-content/uploads/2017/01/Multiple-Linear-Regressions-In-R.pdf)
 
 
 
