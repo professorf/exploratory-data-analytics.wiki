@@ -61,6 +61,10 @@ No readings
 * [R Programming Tutorial: Multiple Regressions](http://professorf.com/wp-content/uploads/2017/01/RProgramming6.pdf)
 * [R Programming Tutorial: Multiple Regressions—Social Media Example](http://professorf.com/wp-content/uploads/2017/01/Multiple-Linear-Regressions-In-R.pdf)
 
+# Week 11 - Non-Linear Regressions
+* [R Programming Tutorial: Non-Linear Regressions](http://professorf.com/wp-content/uploads/2017/01/Multiple-Non-Linear-Regressions-In-R.pdf)
+
+
 
 
 
