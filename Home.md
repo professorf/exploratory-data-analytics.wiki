@@ -72,7 +72,7 @@ No readings
 * [Lecture Note A](http://professorf.com/wp-content/uploads/2017/01/NeuralNetworks-2A.pdf)
 * [Lecture Note B](http://professorf.com/wp-content/uploads/2017/01/NeuralNetworks-2B.pdf)
 * [Lecture Note C](http://professorf.com/wp-content/uploads/2017/01/NeuralNetworks-2C.pdf)
-[Lecture Note C-Advanced, use this instead of C above](http://professorf.com/wp-content/uploads/2017/01/NeuralNetworks-2C-Advanced.pdf)
+* [Lecture Note C-Advanced, use this instead of C above](http://professorf.com/wp-content/uploads/2017/01/NeuralNetworks-2C-Advanced.pdf)
 
 # Week 14 - Naive Bayesian Networks in Excel
 
