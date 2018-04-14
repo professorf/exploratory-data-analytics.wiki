@@ -69,6 +69,10 @@ No readings
 
 # Week 13 - Neural Networks in R
 * [R Programming Tutorial: Neural Networks in R](http://professorf.com/wp-content/uploads/2017/01/RProgramming8a.pdf)
+* [Lecture Note A](http://professorf.com/wp-content/uploads/2017/01/NeuralNetworks-2A.pdf)
+* [Lecture Note B](http://professorf.com/wp-content/uploads/2017/01/NeuralNetworks-2B.pdf)
+* [Lecture Note C](http://professorf.com/wp-content/uploads/2017/01/NeuralNetworks-2C.pdf)
+[Lecture Note C-Advanced, use this instead of C above](http://professorf.com/wp-content/uploads/2017/01/NeuralNetworks-2C-Advanced.pdf)
 
 # Week 14 - Naive Bayesian Networks in Excel
 
