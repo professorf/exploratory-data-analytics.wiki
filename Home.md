@@ -64,6 +64,16 @@ No readings
 # Week 11 - Non-Linear Regressions
 * [R Programming Tutorial: Non-Linear Regressions](http://professorf.com/wp-content/uploads/2017/01/Multiple-Non-Linear-Regressions-In-R.pdf)
 
+# Week 12 - Neural Networks in Excel
+* [ProfessorF's Excel-lent Neural Network](https://github.com/professorf/SMEDA/blob/master/ProfessorFNeuralNetwork.xlsm)
+
+# Week 13 - Neural Networks in R
+* [R Programming Tutorial: Neural Networks in R](http://professorf.com/wp-content/uploads/2017/01/RProgramming8a.pdf)
+
+# Week 14 - Naive Bayesian Networks in Excel
+
+# Week 15 - Bayesian Networks in R
+
 
 
 
